@@ -1,0 +1,15 @@
+node_modules/
+spreadsheet_xlsx/
+scripts/
+.next/
+out/
+.env
+.env.local
+*.log
+__pycache__/
+*.py[cod]
+.DS_Store
+.vercel/
+data/generated/
+requirements.txt
+AGENTS.md

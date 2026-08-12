@@ -1,0 +1,364 @@
+# comments/default（意図的に除外）
+157	https://web.archive.org/web/20170618204913/http://anisonsinger.blogspot.com:80/feeds/100287931228784159/comments/default
+158	https://web.archive.org/web/20200130160928*/http://anisonsinger.blogspot.com:80/feeds/140918008207592657/comments/default
+159	https://web.archive.org/web/20170425022050/http://anisonsinger.blogspot.com:80/feeds/142046040501159554/comments/default
+160	https://web.archive.org/web/20200127101035*/http://anisonsinger.blogspot.com:80/feeds/305702995417585796/comments/default
+161	https://web.archive.org/web/20200130160957*/http://anisonsinger.blogspot.com:80/feeds/325672754895119437/comments/default
+162	https://web.archive.org/web/20171009020109/http://anisonsinger.blogspot.com:80/feeds/494315193356004845/comments/default
+163	https://web.archive.org/web/20191230150144*/http://anisonsinger.blogspot.com:80/feeds/660757348996031598/comments/default
+164	https://web.archive.org/web/20200130161650*/http://anisonsinger.blogspot.com:80/feeds/700830826748874328/comments/default
+165	https://web.archive.org/web/20200130160654*/http://anisonsinger.blogspot.com:80/feeds/708288733585033295/comments/default
+166	https://web.archive.org/web/20180131235121*/http://anisonsinger.blogspot.com:80/feeds/856825910944041242/comments/default
+167	https://web.archive.org/web/20200130075114*/http://anisonsinger.blogspot.com:80/feeds/963958110511792145/comments/default
+168	https://web.archive.org/web/20150121063906/http://anisonsinger.blogspot.com:80/feeds/1022051863632854220/comments/default
+169	https://web.archive.org/web/20170815020255/http://anisonsinger.blogspot.com:80/feeds/1099642347029415505/comments/default
+170	https://web.archive.org/web/20180201000008*/http://anisonsinger.blogspot.com:80/feeds/1722486159260562603/comments/default
+171	https://web.archive.org/web/20170609094057/http://anisonsinger.blogspot.com:80/feeds/1839840042866919780/comments/default
+172	https://web.archive.org/web/20180930112932*/http://anisonsinger.blogspot.com:80/feeds/1841358690130513490/comments/default
+173	https://web.archive.org/web/20160923062019*/http://anisonsinger.blogspot.com:80/feeds/2208848383171717781/comments/default
+174	https://web.archive.org/web/20140601034157/http://anisonsinger.blogspot.com:80/feeds/2255619488504038133/comments/default
+175	https://web.archive.org/web/20170807004719/http://anisonsinger.blogspot.com:80/feeds/2274256682173019104/comments/default
+176	https://web.archive.org/web/20171009015738/http://anisonsinger.blogspot.com:80/feeds/2355264621455404140/comments/default
+177	https://web.archive.org/web/20180226150833/http://anisonsinger.blogspot.com:80/feeds/2369190070873740467/comments/default
+178	https://web.archive.org/web/20191230150214*/http://anisonsinger.blogspot.com:80/feeds/2553115287699921852/comments/default
+179	https://web.archive.org/web/20191230150220*/http://anisonsinger.blogspot.com:80/feeds/2608025033464076551/comments/default
+180	https://web.archive.org/web/20200130161326*/http://anisonsinger.blogspot.com:80/feeds/2609696043703678517/comments/default
+181	https://web.archive.org/web/20180313143944*/http://anisonsinger.blogspot.com:80/feeds/2626580578469081576/comments/default
+182	https://web.archive.org/web/20200917230803*/http://anisonsinger.blogspot.com:80/feeds/2641965910058593808/comments/default
+183	https://web.archive.org/web/20191230150441*/http://anisonsinger.blogspot.com:80/feeds/2660925224788905587/comments/default
+184	https://web.archive.org/web/20150511001822/http://anisonsinger.blogspot.com:80/feeds/2752785255669288825/comments/default
+185	https://web.archive.org/web/20170507154436/http://anisonsinger.blogspot.com:80/feeds/2825047208202012877/comments/default
+186	https://web.archive.org/web/20191230150713*/http://anisonsinger.blogspot.com:80/feeds/3126716794326044673/comments/default
+187	https://web.archive.org/web/20170815020734/http://anisonsinger.blogspot.com:80/feeds/3176558100410609741/comments/default
+188	https://web.archive.org/web/20190928093649*/http://anisonsinger.blogspot.com:80/feeds/3324893815824957087/comments/default
+189	https://web.archive.org/web/20200816215151*/http://anisonsinger.blogspot.com:80/feeds/3383936300323093739/comments/default
+190	https://web.archive.org/web/20200820172656*/http://anisonsinger.blogspot.com:80/feeds/3399106482580206892/comments/default
+191	https://web.archive.org/web/20170830181653/http://anisonsinger.blogspot.com:80/feeds/3449368272610951729/comments/default
+192	https://web.archive.org/web/20180313143954*/http://anisonsinger.blogspot.com:80/feeds/3547392288872317449/comments/default
+193	https://web.archive.org/web/20150122110053/http://anisonsinger.blogspot.com:80/feeds/3674478056014421958/comments/default
+194	https://web.archive.org/web/20200225172553*/http://anisonsinger.blogspot.com:80/feeds/3685265055599549300/comments/default
+195	https://web.archive.org/web/20200218043930*/http://anisonsinger.blogspot.com:80/feeds/3696060389270529030/comments/default
+196	https://web.archive.org/web/20191230150227*/http://anisonsinger.blogspot.com:80/feeds/3712127131829168591/comments/default
+197	https://web.archive.org/web/20200130161559*/http://anisonsinger.blogspot.com:80/feeds/3801031618152442360/comments/default
+198	https://web.archive.org/web/20180205224714/http://anisonsinger.blogspot.com:80/feeds/3841317930167567295/comments/default
+199	https://web.archive.org/web/20180205184629/http://anisonsinger.blogspot.com:80/feeds/4245417155764489574/comments/default
+200	https://web.archive.org/web/20171028053943/http://anisonsinger.blogspot.com:80/feeds/4297096088854243839/comments/default
+201	https://web.archive.org/web/20200127094815*/http://anisonsinger.blogspot.com:80/feeds/4350439413398826474/comments/default
+202	https://web.archive.org/web/20200807135700*/http://anisonsinger.blogspot.com:80/feeds/4443583124222476841/comments/default
+203	https://web.archive.org/web/20200130155652*/http://anisonsinger.blogspot.com:80/feeds/4456787810201357283/comments/default
+204	https://web.archive.org/web/20200127105340*/http://anisonsinger.blogspot.com:80/feeds/4478280170205101321/comments/default
+205	https://web.archive.org/web/20170712102120/http://anisonsinger.blogspot.com:80/feeds/4569457152366334800/comments/default
+206	https://web.archive.org/web/20170608214959/http://anisonsinger.blogspot.com:80/feeds/4704834379192530284/comments/default
+207	https://web.archive.org/web/20191228092834*/http://anisonsinger.blogspot.com:80/feeds/4847040194334567909/comments/default
+208	https://web.archive.org/web/20170620150752/http://anisonsinger.blogspot.com:80/feeds/5092820175978677823/comments/default
+209	https://web.archive.org/web/20200130075500*/http://anisonsinger.blogspot.com:80/feeds/5590683028523262631/comments/default
+210	https://web.archive.org/web/20170509032113*/http://anisonsinger.blogspot.com:80/feeds/5709739863531419369/comments/default
+211	https://web.archive.org/web/20191230150558*/http://anisonsinger.blogspot.com:80/feeds/5877731781074956248/comments/default
+212	https://web.archive.org/web/20170620145827/http://anisonsinger.blogspot.com:80/feeds/6439586745637327774/comments/default
+213	https://web.archive.org/web/20180421192943/http://anisonsinger.blogspot.com:80/feeds/6573433267250560455/comments/default
+214	https://web.archive.org/web/20150514080339/http://anisonsinger.blogspot.com:80/feeds/6775134373236144960/comments/default
+215	https://web.archive.org/web/20180226150943/http://anisonsinger.blogspot.com:80/feeds/7041071250838791933/comments/default
+216	https://web.archive.org/web/20201006040009*/http://anisonsinger.blogspot.com:80/feeds/7397035604993515661/comments/default
+217	https://web.archive.org/web/20191230150248*/http://anisonsinger.blogspot.com:80/feeds/7430929308882913901/comments/default
+218	https://web.archive.org/web/20170914041809*/http://anisonsinger.blogspot.com:80/feeds/7533372626682536055/comments/default
+219	https://web.archive.org/web/20180205224933/http://anisonsinger.blogspot.com:80/feeds/7597200043642456320/comments/default
+220	https://web.archive.org/web/20181011202439*/http://anisonsinger.blogspot.com:80/feeds/7621632873545227494/comments/default
+221	https://web.archive.org/web/20180131234930*/http://anisonsinger.blogspot.com:80/feeds/7696419187787382795/comments/default
+222	https://web.archive.org/web/20170914042207/http://anisonsinger.blogspot.com:80/feeds/8017996580217474814/comments/default
+223	https://web.archive.org/web/20180131235132*/http://anisonsinger.blogspot.com:80/feeds/8079997649518095682/comments/default
+224	https://web.archive.org/web/20180226150856/http://anisonsinger.blogspot.com:80/feeds/8100277694733154341/comments/default
+225	https://web.archive.org/web/20201029234334*/http://anisonsinger.blogspot.com:80/feeds/8165054465726454749/comments/default
+226	https://web.archive.org/web/20170707061614/http://anisonsinger.blogspot.com:80/feeds/8243782190048770190/comments/default
+227	https://web.archive.org/web/20170430224119/http://anisonsinger.blogspot.com:80/feeds/8349623457096217999/comments/default
+228	https://web.archive.org/web/20180808142149*/http://anisonsinger.blogspot.com:80/feeds/8616883181460498798/comments/default
+229	https://web.archive.org/web/20180226150956/http://anisonsinger.blogspot.com:80/feeds/8863966211911929756/comments/default
+230	https://web.archive.org/web/20180610091402*/http://anisonsinger.blogspot.com:80/feeds/8992791351856404900/comments/default
+231	https://web.archive.org/web/20180201000022*/http://anisonsinger.blogspot.com:80/feeds/9051042824843929637/comments/default
+232	https://web.archive.org/web/20191230150643*/http://anisonsinger.blogspot.com:80/feeds/9096838473649703342/comments/default
+233	https://web.archive.org/web/20170722231454/http://anisonsinger.blogspot.com:80/feeds/9178531026545111966/comments/default
+492	https://web.archive.org/web/20190928093709/http://anisonsinger.blogspot.com/feeds/12033301036330143/comments/default
+493	https://web.archive.org/web/20201004111241*/http://anisonsinger.blogspot.com/feeds/62627080228044077/comments/default
+494	https://web.archive.org/web/20180131235022*/http://anisonsinger.blogspot.com/feeds/119074248668140071/comments/default
+495	https://web.archive.org/web/20201002161247*/http://anisonsinger.blogspot.com/feeds/234998344031723939/comments/default
+496	https://web.archive.org/web/20160923061956/http://anisonsinger.blogspot.com/feeds/240074419957981130/comments/default
+497	https://web.archive.org/web/20180131235039/http://anisonsinger.blogspot.com/feeds/288667544751338163/comments/default
+498	https://web.archive.org/web/20180131235646/http://anisonsinger.blogspot.com/feeds/360622585910036711/comments/default
+499	https://web.archive.org/web/20190928093708*/http://anisonsinger.blogspot.com/feeds/369519390490518115/comments/default
+500	https://web.archive.org/web/20190928093645*/http://anisonsinger.blogspot.com/feeds/395109431941302579/comments/default
+501	https://web.archive.org/web/20180205224735*/http://anisonsinger.blogspot.com/feeds/522075013930986785/comments/default
+502	https://web.archive.org/web/20190928093712*/http://anisonsinger.blogspot.com/feeds/564632761852236301/comments/default
+503	https://web.archive.org/web/20191016152039*/http://anisonsinger.blogspot.com/feeds/565025415595755767/comments/default
+504	https://web.archive.org/web/20191016143449*/http://anisonsinger.blogspot.com/feeds/579729178282215568/comments/default
+505	https://web.archive.org/web/20201004182240*/http://anisonsinger.blogspot.com/feeds/675427900824466318/comments/default
+506	https://web.archive.org/web/20200130075604*/http://anisonsinger.blogspot.com/feeds/696145242573982990/comments/default
+507	https://web.archive.org/web/20200229162509*/http://anisonsinger.blogspot.com/feeds/781502585415260077/comments/default
+508	https://web.archive.org/web/20160924162830/http://anisonsinger.blogspot.com/feeds/803468705690973842/comments/default
+509	https://web.archive.org/web/20201005174913*/http://anisonsinger.blogspot.com/feeds/809126902842708772/comments/default
+510	https://web.archive.org/web/20190928093653*/http://anisonsinger.blogspot.com/feeds/821665891479588537/comments/default
+511	https://web.archive.org/web/20200130161247*/http://anisonsinger.blogspot.com/feeds/935332186751085229/comments/default
+512	https://web.archive.org/web/20180131225259*/http://anisonsinger.blogspot.com/feeds/954208092491344131/comments/default
+513	https://web.archive.org/web/20180131235631/http://anisonsinger.blogspot.com/feeds/958632370459845460/comments/default
+514	https://web.archive.org/web/20160923062111/http://anisonsinger.blogspot.com/feeds/991135040077847632/comments/default
+515	https://web.archive.org/web/20180131235734/http://anisonsinger.blogspot.com/feeds/1020191368059467682/comments/default
+516	https://web.archive.org/web/20200213005503*/http://anisonsinger.blogspot.com/feeds/1112380352424753856/comments/default
+517	https://web.archive.org/web/20200208233025*/http://anisonsinger.blogspot.com/feeds/1161884098308226971/comments/default
+518	https://web.archive.org/web/20200127104334*/http://anisonsinger.blogspot.com/feeds/1162518307893881419/comments/default
+519	https://web.archive.org/web/20201030104540*/http://anisonsinger.blogspot.com/feeds/1167535888031656362/comments/default
+520	https://web.archive.org/web/20180226150828*/http://anisonsinger.blogspot.com/feeds/1203898383927817423/comments/default
+521	https://web.archive.org/web/20201009230627/http://anisonsinger.blogspot.com/feeds/1263314077623504069/comments/default
+522	https://web.archive.org/web/20200907031606*/http://anisonsinger.blogspot.com/feeds/1334844460188517674/comments/default
+523	https://web.archive.org/web/20200916224905*/http://anisonsinger.blogspot.com/feeds/1385217253453922468/comments/default
+524	https://web.archive.org/web/20190928093604*/http://anisonsinger.blogspot.com/feeds/1395990846201134607/comments/default
+525	https://web.archive.org/web/20170914042202*/http://anisonsinger.blogspot.com/feeds/1421987181682752189/comments/default
+526	https://web.archive.org/web/20170306133059/http://anisonsinger.blogspot.com/feeds/1465953332613265813/comments/default
+527	https://web.archive.org/web/20200229011127*/http://anisonsinger.blogspot.com/feeds/1475256070862623356/comments/default
+528	https://web.archive.org/web/20200724180247*/http://anisonsinger.blogspot.com/feeds/1534351119192769905/comments/default
+529	https://web.archive.org/web/20160923062043/http://anisonsinger.blogspot.com/feeds/1650416870283458712/comments/default
+530	https://web.archive.org/web/20200927235733*/http://anisonsinger.blogspot.com/feeds/1943091535205282755/comments/default
+531	https://web.archive.org/web/20200130160023*/http://anisonsinger.blogspot.com/feeds/2013311407370652205/comments/default
+532	https://web.archive.org/web/20180131235712/http://anisonsinger.blogspot.com/feeds/2048463380926768715/comments/default
+533	https://web.archive.org/web/20160923061129/http://anisonsinger.blogspot.com/feeds/2081806927185335120/comments/default
+534	https://web.archive.org/web/20201011044442*/http://anisonsinger.blogspot.com/feeds/2121281723455312937/comments/default
+535	https://web.archive.org/web/20191016143310*/http://anisonsinger.blogspot.com/feeds/2248257180635019671/comments/default
+536	https://web.archive.org/web/20161013182905*/http://anisonsinger.blogspot.com/feeds/2268851210007381662/comments/default
+537	https://web.archive.org/web/20160403022744/http://anisonsinger.blogspot.com/feeds/2304449082195911387/comments/default
+538	https://web.archive.org/web/20160923154636/http://anisonsinger.blogspot.com/feeds/2508686268602411444/comments/default
+539	https://web.archive.org/web/20180131235839/http://anisonsinger.blogspot.com/feeds/2557525685249146173/comments/default
+540	https://web.archive.org/web/20170814192148*/http://anisonsinger.blogspot.com/feeds/2608654481783276036/comments/default
+541	https://web.archive.org/web/20190928093648/http://anisonsinger.blogspot.com/feeds/2725697126395083779/comments/default
+542	https://web.archive.org/web/20170820094751*/http://anisonsinger.blogspot.com/feeds/2803590352498765239/comments/default
+543	https://web.archive.org/web/20200212092149*/http://anisonsinger.blogspot.com/feeds/2854982826418185140/comments/default
+544	https://web.archive.org/web/20201029064152*/http://anisonsinger.blogspot.com/feeds/2934739495281204803/comments/default
+545	https://web.archive.org/web/20180131235923/http://anisonsinger.blogspot.com/feeds/2966064446764210117/comments/default
+546	https://web.archive.org/web/20170901053007*/http://anisonsinger.blogspot.com/feeds/2979601896511336836/comments/default
+547	https://web.archive.org/web/20180131235328/http://anisonsinger.blogspot.com/feeds/3324010721011780269/comments/default
+548	https://web.archive.org/web/20180131234958/http://anisonsinger.blogspot.com/feeds/3406293514275066796/comments/default
+549	https://web.archive.org/web/20160923061907/http://anisonsinger.blogspot.com/feeds/3444571683658250040/comments/default
+550	https://web.archive.org/web/20200202150925*/http://anisonsinger.blogspot.com/feeds/3488224982628363304/comments/default
+551	https://web.archive.org/web/20201002192837*/http://anisonsinger.blogspot.com/feeds/3488457267551183241/comments/default
+552	https://web.archive.org/web/20190928093709/http://anisonsinger.blogspot.com/feeds/3520258144508488151/comments/default
+553	https://web.archive.org/web/20190928093712/http://anisonsinger.blogspot.com/feeds/3541874768355358362/comments/default
+554	https://web.archive.org/web/20180131235955/http://anisonsinger.blogspot.com/feeds/3607389423390271039/comments/default
+555	https://web.archive.org/web/20190928093649/http://anisonsinger.blogspot.com/feeds/3615139225016791666/comments/default
+556	https://web.archive.org/web/20190709161906/http://anisonsinger.blogspot.com/feeds/3620272794984137327/comments/default
+557	https://web.archive.org/web/20160922071639/http://anisonsinger.blogspot.com/feeds/3659392266442427367/comments/default
+558	https://web.archive.org/web/20191230150116*/http://anisonsinger.blogspot.com/feeds/3661169790057406584/comments/default
+559	https://web.archive.org/web/20201028070541/http://anisonsinger.blogspot.com/feeds/3680318142450688026/comments/default
+560	https://web.archive.org/web/20160923061848/http://anisonsinger.blogspot.com/feeds/3716710449441404050/comments/default
+561	https://web.archive.org/web/20180131235850/http://anisonsinger.blogspot.com/feeds/3891647554734698177/comments/default
+562	https://web.archive.org/web/20160923061815/http://anisonsinger.blogspot.com/feeds/3977557387912784368/comments/default
+563	https://web.archive.org/web/20190928093714/http://anisonsinger.blogspot.com/feeds/4040542473960863976/comments/default
+564	https://web.archive.org/web/20180131235427/http://anisonsinger.blogspot.com/feeds/4154242206010478087/comments/default
+565	https://web.archive.org/web/20190928093654*/http://anisonsinger.blogspot.com/feeds/4192388506359507473/comments/default
+566	https://web.archive.org/web/20180131235313/http://anisonsinger.blogspot.com/feeds/4239466364804829542/comments/default
+567	https://web.archive.org/web/20190928093706*/http://anisonsinger.blogspot.com/feeds/4242979716148996515/comments/default
+568	https://web.archive.org/web/20160923062013/http://anisonsinger.blogspot.com/feeds/4298628052197650758/comments/default
+569	https://web.archive.org/web/20180131235224/http://anisonsinger.blogspot.com/feeds/4378073332508811020/comments/default
+570	https://web.archive.org/web/20200721065419*/http://anisonsinger.blogspot.com/feeds/4466998995637019091/comments/default
+571	https://web.archive.org/web/20190928093656*/http://anisonsinger.blogspot.com/feeds/4485680218349002630/comments/default
+572	https://web.archive.org/web/20180131235220/http://anisonsinger.blogspot.com/feeds/4497814359538936230/comments/default
+573	https://web.archive.org/web/20180131235005/http://anisonsinger.blogspot.com/feeds/4688870364426637097/comments/default
+574	https://web.archive.org/web/20160923061932/http://anisonsinger.blogspot.com/feeds/4718854657875539562/comments/default
+575	https://web.archive.org/web/20160923062036/http://anisonsinger.blogspot.com/feeds/4809950833643220998/comments/default
+576	https://web.archive.org/web/20190928093642*/http://anisonsinger.blogspot.com/feeds/4858996484172591023/comments/default
+577	https://web.archive.org/web/20191228093133*/http://anisonsinger.blogspot.com/feeds/4927502929449978987/comments/default
+578	https://web.archive.org/web/20170609150152*/http://anisonsinger.blogspot.com/feeds/5059892711330603914/comments/default
+579	https://web.archive.org/web/20160923061007/http://anisonsinger.blogspot.com/feeds/5061219257123611921/comments/default
+580	https://web.archive.org/web/20160923061045/http://anisonsinger.blogspot.com/feeds/5145643169555894623/comments/default
+581	https://web.archive.org/web/20200131093749*/http://anisonsinger.blogspot.com/feeds/5184954112663239240/comments/default
+582	https://web.archive.org/web/20160923061841/http://anisonsinger.blogspot.com/feeds/5259588457728333641/comments/default
+583	https://web.archive.org/web/20160923061113/http://anisonsinger.blogspot.com/feeds/5262299284762291591/comments/default
+584	https://web.archive.org/web/20191016141134*/http://anisonsinger.blogspot.com/feeds/5269131701635527802/comments/default
+585	https://web.archive.org/web/20190928093656*/http://anisonsinger.blogspot.com/feeds/5285155567772572043/comments/default
+586	https://web.archive.org/web/20190928093705*/http://anisonsinger.blogspot.com/feeds/5291737622655247698/comments/default
+587	https://web.archive.org/web/20160923061938/http://anisonsinger.blogspot.com/feeds/5305221640957835588/comments/default
+588	https://web.archive.org/web/20200226125017/http://anisonsinger.blogspot.com/feeds/5371859492619467428/comments/default
+589	https://web.archive.org/web/20190928093653*/http://anisonsinger.blogspot.com/feeds/5391157910302797422/comments/default
+590	https://web.archive.org/web/20180930112727*/http://anisonsinger.blogspot.com/feeds/5410174466436893235/comments/default
+591	https://web.archive.org/web/20201024145119*/http://anisonsinger.blogspot.com/feeds/5435706209717619244/comments/default
+592	https://web.archive.org/web/20191016145316*/http://anisonsinger.blogspot.com/feeds/5457676818994055384/comments/default
+593	https://web.archive.org/web/20201019091345*/http://anisonsinger.blogspot.com/feeds/5488278504879427825/comments/default
+594	https://web.archive.org/web/20160923061152/http://anisonsinger.blogspot.com/feeds/5522624316387327659/comments/default
+595	https://web.archive.org/web/20180131235351/http://anisonsinger.blogspot.com/feeds/5552323960919809091/comments/default
+596	https://web.archive.org/web/20201002230421*/http://anisonsinger.blogspot.com/feeds/5580346832339720032/comments/default
+597	https://web.archive.org/web/20180131235742/http://anisonsinger.blogspot.com/feeds/5690389275815749539/comments/default
+598	https://web.archive.org/web/20160923061808/http://anisonsinger.blogspot.com/feeds/5744831229586875252/comments/default
+599	https://web.archive.org/web/20160331195558/http://anisonsinger.blogspot.com/feeds/5756483583944495929/comments/default
+600	https://web.archive.org/web/20190928093655/http://anisonsinger.blogspot.com/feeds/5849307555801920225/comments/default
+601	https://web.archive.org/web/20161014051128/http://anisonsinger.blogspot.com/feeds/5994649695213565040/comments/default
+602	https://web.archive.org/web/20190928093700/http://anisonsinger.blogspot.com/feeds/6027151591743725558/comments/default
+603	https://web.archive.org/web/20160923194831/http://anisonsinger.blogspot.com/feeds/6083335698291888541/comments/default
+604	https://web.archive.org/web/20161202172901/http://anisonsinger.blogspot.com/feeds/6088632152565844912/comments/default
+605	https://web.archive.org/web/20160924161916/http://anisonsinger.blogspot.com/feeds/6091494305101833052/comments/default
+606	https://web.archive.org/web/20190928093658/http://anisonsinger.blogspot.com/feeds/6119334342406974996/comments/default
+607	https://web.archive.org/web/20180131235759/http://anisonsinger.blogspot.com/feeds/6240496123455899501/comments/default
+608	https://web.archive.org/web/20180131235620/http://anisonsinger.blogspot.com/feeds/6331416892911852597/comments/default
+609	https://web.archive.org/web/20190928093711*/http://anisonsinger.blogspot.com/feeds/6523707163632445663/comments/default
+610	https://web.archive.org/web/20180201000012*/http://anisonsinger.blogspot.com/feeds/6536613180184834099/comments/default
+611	https://web.archive.org/web/20180131235043*/http://anisonsinger.blogspot.com/feeds/6673929054539519652/comments/default
+612	https://web.archive.org/web/20190928093653*/http://anisonsinger.blogspot.com/feeds/6708774250252451200/comments/default
+613	https://web.archive.org/web/20190928093713/http://anisonsinger.blogspot.com/feeds/6745540036638393820/comments/default
+614	https://web.archive.org/web/20201007173224*/http://anisonsinger.blogspot.com/feeds/6763722917339793465/comments/default
+615	https://web.archive.org/web/20200229011837/http://anisonsinger.blogspot.com/feeds/6857036319324675500/comments/default
+616	https://web.archive.org/web/20191230150149*/http://anisonsinger.blogspot.com/feeds/6919652726059486819/comments/default
+617	https://web.archive.org/web/20180131235015*/http://anisonsinger.blogspot.com/feeds/7027685095903057999/comments/default
+618	https://web.archive.org/web/20190928093652/http://anisonsinger.blogspot.com/feeds/7072668864263191740/comments/default
+619	https://web.archive.org/web/20190928093706/http://anisonsinger.blogspot.com/feeds/7081294572547997803/comments/default
+620	https://web.archive.org/web/20200226195643*/http://anisonsinger.blogspot.com/feeds/7102229268404101811/comments/default
+621	https://web.archive.org/web/20180131235011/http://anisonsinger.blogspot.com/feeds/7159878025432571038/comments/default
+622	https://web.archive.org/web/20200125183937*/http://anisonsinger.blogspot.com/feeds/7167068655463531953/comments/default
+623	https://web.archive.org/web/20180226150951*/http://anisonsinger.blogspot.com/feeds/7306741750032577722/comments/default
+624	https://web.archive.org/web/20160923062121/http://anisonsinger.blogspot.com/feeds/7336342019658342224/comments/default
+625	https://web.archive.org/web/20200229085958*/http://anisonsinger.blogspot.com/feeds/7387050582249435573/comments/default
+626	https://web.archive.org/web/20190928093700/http://anisonsinger.blogspot.com/feeds/7431633818923244444/comments/default
+627	https://web.archive.org/web/20200306213726/http://anisonsinger.blogspot.com/feeds/7458272994959938840/comments/default
+628	https://web.archive.org/web/20200201224805*/http://anisonsinger.blogspot.com/feeds/7533636009055813506/comments/default
+629	https://web.archive.org/web/20160923061900/http://anisonsinger.blogspot.com/feeds/7731225112526734065/comments/default
+630	https://web.archive.org/web/20201014120410/http://anisonsinger.blogspot.com/feeds/7814256931628396076/comments/default
+631	https://web.archive.org/web/20190928093650*/http://anisonsinger.blogspot.com/feeds/7828518289683482967/comments/default
+632	https://web.archive.org/web/20161014052227*/http://anisonsinger.blogspot.com/feeds/7853724353001665759/comments/default
+633	https://web.archive.org/web/20190928093659*/http://anisonsinger.blogspot.com/feeds/7940195142948504030/comments/default
+634	https://web.archive.org/web/20200216161540*/http://anisonsinger.blogspot.com/feeds/7963965172579138665/comments/default
+635	https://web.archive.org/web/20200908053132*/http://anisonsinger.blogspot.com/feeds/7966344482264367908/comments/default
+636	https://web.archive.org/web/20200302173117*/http://anisonsinger.blogspot.com/feeds/8060969870161620951/comments/default
+637	https://web.archive.org/web/20201111161953*/http://anisonsinger.blogspot.com/feeds/8086205026727814028/comments/default
+638	https://web.archive.org/web/20200225172452*/http://anisonsinger.blogspot.com/feeds/8118838489854599140/comments/default
+639	https://web.archive.org/web/20190928093719*/http://anisonsinger.blogspot.com/feeds/8391990847507786047/comments/default
+640	https://web.archive.org/web/20160923061945/http://anisonsinger.blogspot.com/feeds/8447268866867894176/comments/default
+641	https://web.archive.org/web/20190928093636*/http://anisonsinger.blogspot.com/feeds/8465136105895184364/comments/default
+642	https://web.archive.org/web/20200703060440*/http://anisonsinger.blogspot.com/feeds/8650885505191463534/comments/default
+643	https://web.archive.org/web/20200202011711/http://anisonsinger.blogspot.com/feeds/8691023788582979027/comments/default
+644	https://web.archive.org/web/20170830181127*/http://anisonsinger.blogspot.com/feeds/8778306578144912706/comments/default
+645	https://web.archive.org/web/20190928093649/http://anisonsinger.blogspot.com/feeds/8807115617264483623/comments/default
+646	https://web.archive.org/web/20160923061854/http://anisonsinger.blogspot.com/feeds/8827667621393027456/comments/default
+647	https://web.archive.org/web/20200802190657*/http://anisonsinger.blogspot.com/feeds/8942328829232167831/comments/default
+648	https://web.archive.org/web/20201014123042*/http://anisonsinger.blogspot.com/feeds/8947230013489557344/comments/default
+649	https://web.archive.org/web/20201014135452*/http://anisonsinger.blogspot.com/feeds/8960631626801268206/comments/default
+650	https://web.archive.org/web/20200203202727/http://anisonsinger.blogspot.com/feeds/9039241669567131648/comments/default
+651	https://web.archive.org/web/20191016150805*/http://anisonsinger.blogspot.com/feeds/9109928456840029993/comments/default
+652	https://web.archive.org/web/20200906123357*/http://anisonsinger.blogspot.com/feeds/9157759171822341190/comments/default
+653	https://web.archive.org/web/20180131235342/http://anisonsinger.blogspot.com/feeds/9170534129362668857/comments/default
+654	https://web.archive.org/web/20200127105331*/http://anisonsinger.blogspot.com/feeds/9209200269490297974/comments/default
+713	https://web.archive.org/web/20201030175104*/https://anisonsinger.blogspot.com/feeds/2586646501687284893/comments/default
+714	https://web.archive.org/web/20200829135759*/https://anisonsinger.blogspot.com/feeds/2963704169028694579/comments/default
+715	https://web.archive.org/web/20201029173932*/https://anisonsinger.blogspot.com/feeds/4451811371129876275/comments/default
+716	https://web.archive.org/web/20200907162036/https://anisonsinger.blogspot.com/feeds/6528599067752351882/comments/default
+
+# 取得失敗
+266	http://web.archive.org/web/20251115093626/http://anisonsinger.blogspot.com/2013/09/blog-post_7121.html	TimeoutError: timed out
+668	http://web.archive.org/web/20190928093613/http://anisonsinger.blogspot.com/search/label/%E3%83%AC%E3%83%BC%E3%83%99%E3%83%AB%20-%20%E3%83%86%E3%82%A4%E3%83%81%E3%82%AF	URLError: <urlopen error timed out>
+
+# 取得成功・docs.google.com未検出
+1		http://web.archive.org/web/20251117195902/http://anisonsinger.blogspot.com/
+16		http://web.archive.org/web/20251120204433/http://anisonsinger.blogspot.com:80/2013/09/blog-post_3683.html
+23		http://web.archive.org/web/20251213211049/http://anisonsinger.blogspot.com:80/2013/09/blog-post_9659.html
+26	アニソンCD売り上げデータ保管庫: アニソン歌手・声優関連CDオリコン月間ランキング (2013)	http://web.archive.org/web/20190821083327/http://anisonsinger.blogspot.com:80/2013/09/in-2013.html
+27	アニソンCD売り上げデータ保管庫: アニソン歌手・声優関連CDオリコン年間ランキング	http://web.archive.org/web/20201031123539/http://anisonsinger.blogspot.com:80/2013/09/in.html
+31		http://web.archive.org/web/20251115054630/http://anisonsinger.blogspot.com:80/2013/09/petit-milady.html
+53	アニソンCD売り上げデータ保管庫: 2014	http://web.archive.org/web/20170509032200/http://anisonsinger.blogspot.com:80/2014/
+64	アニソンCD売り上げデータ保管庫: デイリーランキングピックアップ (2014/06/02 - 2014/06/08)	http://web.archive.org/web/20180621151610/http://anisonsinger.blogspot.com:80/2014/06/20140602-20140608.html
+65		http://web.archive.org/web/20230128152639/http://anisonsinger.blogspot.com:80/2014/06/aimer.html
+72	アニソンCD売り上げデータ保管庫: デイリーランキングピックアップ (2014/06/30 - 2014/07/06)	http://web.archive.org/web/20170621010437/http://anisonsinger.blogspot.com:80/2014/07/20140630-20140706.html
+85	アニソンCD売り上げデータ保管庫: デイリーランキングピックアップ (2015/01/19 - 2015/01/25)	http://web.archive.org/web/20170422221742/http://anisonsinger.blogspot.com:80/2015/01/20150119-20150125.html
+86		http://web.archive.org/web/20260217102059/http://anisonsinger.blogspot.com:80/2015/02/blog-post_57.html
+88		http://web.archive.org/web/20260214044220/http://anisonsinger.blogspot.com:80/2015/06/20157-9.html
+94		http://web.archive.org/web/20251115082959/http://anisonsinger.blogspot.com:80/2015/11/blog-post.html
+98	アニソンCD売り上げデータ保管庫: デイリーランキングピックアップ (2016/02/29 - 2016/03/06)	http://web.archive.org/web/20180814174246/http://anisonsinger.blogspot.com:80/2016/03/20160229-20160306.html
+99	アニソンCD売り上げデータ保管庫: デイリーランキングピックアップ (2016/03/21 - 2016/03/27)	http://web.archive.org/web/20181006024545/http://anisonsinger.blogspot.com:80/2016/03/20160321-20160327.html
+110		http://web.archive.org/web/20251203170415/http://anisonsinger.blogspot.com:80/2016/10/blog-post_24.html
+111	アニソンCD売り上げデータ保管庫: デイリーランキングピックアップ (2016/12/19 - 2016/12/25)	http://web.archive.org/web/20170418183624/http://anisonsinger.blogspot.com:80/2016/12/20161219-20161225.html
+115	アニソンCD売り上げデータ保管庫: デイリーランキングピックアップ (2017/02/27 - 2017/03/05)	http://web.archive.org/web/20180702012157/http://anisonsinger.blogspot.com:80/2017/02/20170227-20170305.html
+125	アニソンCD売り上げデータ保管庫: デイリーランキングピックアップ (2017/08/07 - 2017/08/13)	http://web.archive.org/web/20170816090251/http://anisonsinger.blogspot.com:80/2017/08/20170807-20170813.html
+143	アニソンCD売り上げデータ保管庫: デイリーランキングピックアップ (2018/05/14 - 2018/05/20)	http://web.archive.org/web/20180911065809/http://anisonsinger.blogspot.com:80/2018/05/20180514-20180520.html
+144	アニソンCD売り上げデータ保管庫: デイリーランキングピックアップ (2018/05/21 - 2018/05/27)	http://web.archive.org/web/20181004181709/http://anisonsinger.blogspot.com:80/2018/05/20180521-20180527.html
+241		http://web.archive.org/web/20250609084312/http://anisonsinger.blogspot.com/2013/09/blog-post_191.html
+243		http://web.archive.org/web/20240702064836/http://anisonsinger.blogspot.com/2013/09/blog-post_397.html
+252		http://web.archive.org/web/20240702155341/http://anisonsinger.blogspot.com/2013/09/blog-post_2517.html
+262		http://web.archive.org/web/20241204015025/http://anisonsinger.blogspot.com/2013/09/blog-post_5501.html
+264		http://web.archive.org/web/20251126174657/http://anisonsinger.blogspot.com/2013/09/blog-post_6399.html
+269		http://web.archive.org/web/20251115143801/http://anisonsinger.blogspot.com/2013/09/blog-post_7987.html
+284		http://web.archive.org/web/20241229010914/http://anisonsinger.blogspot.com/2013/09/fripside.html
+287		http://web.archive.org/web/20250121091445/http://anisonsinger.blogspot.com/2013/09/kalafina.html
+292		http://web.archive.org/web/20251128102910/http://anisonsinger.blogspot.com/2013/09/petit-milady.html?m=1
+295		http://web.archive.org/web/20240720031537/http://anisonsinger.blogspot.com/2013/09/school-idol-project.html
+303		http://web.archive.org/web/20250629015501/http://anisonsinger.blogspot.com/2013/09/the-idolmster.html
+304		http://web.archive.org/web/20220418070803/http://anisonsinger.blogspot.com/2013/09/the-idolmster.html?m=1
+312	アニソンCD売り上げデータ保管庫: アニソン歌手・声優関連CDオリコン月間ランキング (2012)	http://web.archive.org/web/20191016142904/http://anisonsinger.blogspot.com/2013/10/in-2012.html
+328	アニソンCD売り上げデータ保管庫: アニソン歌手・声優関連CDオリコン月間ランキング (2014)	http://web.archive.org/web/20191016141229/http://anisonsinger.blogspot.com/2014/02/monthlyoricon2014.html
+341		http://web.archive.org/web/20221213180957/http://anisonsinger.blogspot.com/2014/08/blog-post_23.html
+348		http://web.archive.org/web/20251129000020/http://anisonsinger.blogspot.com/2014/10/everying.html
+354	アニソンCD売り上げデータ保管庫: アニソン歌手・声優関連CDオリコン月間ランキング (2015)	http://web.archive.org/web/20190719044001/http://anisonsinger.blogspot.com/2015/01/monthlyoricon2015.html
+357	アニソンCD売り上げデータ保管庫: 掲示板	http://web.archive.org/web/20210301122706/http://anisonsinger.blogspot.com/2015/02/blog-post_27.html
+362		http://web.archive.org/web/20230509144012/http://anisonsinger.blogspot.com/2015/04/trysail.html
+363		http://web.archive.org/web/20251115192053/http://anisonsinger.blogspot.com/2015/05/hayami-saori.html
+375		http://web.archive.org/web/20250917102724/http://anisonsinger.blogspot.com/2015/12/2016.html
+387		http://web.archive.org/web/20250123080932/http://anisonsinger.blogspot.com/2016/03/2016_25.html
+388		http://web.archive.org/web/20230326035641/http://anisonsinger.blogspot.com/2016/03/bang-5dreampoppinparty.html
+389		http://web.archive.org/web/20251117225724/http://anisonsinger.blogspot.com/2016/03/bang-dreampoppinparty.html
+397		http://web.archive.org/web/20250123115009/http://anisonsinger.blogspot.com/2016/06/2016_16.html
+403		http://web.archive.org/web/20260224120612/http://anisonsinger.blogspot.com/2016/08/vocaloid.html
+408		http://web.archive.org/web/20251230112627/http://anisonsinger.blogspot.com/2017/01/2017winter.html
+415		http://web.archive.org/web/20250818145537/http://anisonsinger.blogspot.com/2017/03/2017winter-ranking.html
+419	アニソンCD売り上げデータ保管庫: アニソン＆声優アーティストの最新オリジナルアルバム＆ライブ映像ランキング	http://web.archive.org/web/20190717021520/http://anisonsinger.blogspot.com/2017/03/orialranking-seiyuu.html
+435	アニソンCD売り上げデータ保管庫: デイリーランキングピックアップ (2017/10/16 - 2017/10/22)	http://web.archive.org/web/20180506124340/http://anisonsinger.blogspot.com/2017/10/20171016-20171022.html
+436	アニソンCD売り上げデータ保管庫: デイリーランキングピックアップ (2017/10/23 - 2017/10/29)	http://web.archive.org/web/20180131235412/http://anisonsinger.blogspot.com/2017/10/20171023-20171029.html
+442		http://web.archive.org/web/20250120125339/http://anisonsinger.blogspot.com/2017/11/iku.html
+465	アニソンCD売り上げデータ保管庫: 初動枚数の集計期間について	http://web.archive.org/web/20201030101049/http://anisonsinger.blogspot.com/2019/03/blog-post.html
+485		http://web.archive.org/web/20210530032032/http://anisonsinger.blogspot.com/2020/02/kobayashi-aika.html
+487	Wayback Machine	http://web.archive.org/web/20210507131124/http://anisonsinger.blogspot.com/b/csi.js?h=4sIGg4Q0MrxdMwjTwsyJBGUAZbljSmH8-8Fa9_hVOC0
+488	Wayback Machine	http://web.archive.org/web/20161003082824/http://anisonsinger.blogspot.com/b/csi.js?h=-AVV05qI_H8sU0XxDznfxQII8xb1NysKSug4v65PDfM
+489	Wayback Machine	http://web.archive.org/web/20201014190332/http://anisonsinger.blogspot.com/b/csi.js?h=mAYJxKfpTkYPzB_7hLG5lzbcagEC0l5gtuZ3sZM_qOg
+490	Wayback Machine	http://web.archive.org/web/20211118042541/http://anisonsinger.blogspot.com/b/csi.js?h=P9zwrm33YLNHpg48p6GbuNxPK71xbbMcWLo97eOEAD0
+491	Wayback Machine	http://web.archive.org/web/20231022112407/http://anisonsinger.blogspot.com/favicon.ico
+655	Wayback Machine	http://web.archive.org/web/20200829160644/http://anisonsinger.blogspot.com/feeds/posts/default
+656	Wayback Machine	http://web.archive.org/web/20200829173400/http://anisonsinger.blogspot.com/feeds/posts/default?alt=rss
+657	Wayback Machine	http://web.archive.org/web/20210416072403/http://anisonsinger.blogspot.com/js/cookienotice.js
+658	Wayback Machine	http://web.archive.org/web/20231021045716/http://anisonsinger.blogspot.com/robots.txt
+659	アニソンCD売り上げデータ保管庫: 10年以上続く作品	http://web.archive.org/web/20190928093637/http://anisonsinger.blogspot.com/search/label/10%E5%B9%B4%E4%BB%A5%E4%B8%8A%E7%B6%9A%E3%81%8F%E4%BD%9C%E5%93%81?max-results=1000
+660	アニソンCD売り上げデータ保管庫: 1990年代	http://web.archive.org/web/20190928093640/http://anisonsinger.blogspot.com/search/label/1990%E5%B9%B4%E4%BB%A3?max-results=1000
+661		http://web.archive.org/web/20240813093326/http://anisonsinger.blogspot.com/search/label/%E3%82%A2%E3%83%8B%E3%82%BD%E3%83%B3%E6%AD%8C%E6%89%8B%E4%B8%80%E8%A6%A7?max-results=1000
+662	アニソンCD売り上げデータ保管庫: アニメ作品一覧．他	http://web.archive.org/web/20190928093609/http://anisonsinger.blogspot.com/search/label/%E3%82%A2%E3%83%8B%E3%83%A1%E4%BD%9C%E5%93%81%E4%B8%80%E8%A6%A7%EF%BC%8E%E4%BB%96?max-results=1000
+663	アニソンCD売り上げデータ保管庫: リリーススケジュール	http://web.archive.org/web/20190928093632/http://anisonsinger.blogspot.com/search/label/%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B9%E3%82%B9%E3%82%B1%E3%82%B8%E3%83%A5%E3%83%BC%E3%83%AB?max-results=1000
+664	アニソンCD売り上げデータ保管庫: レーベル - avex	http://web.archive.org/web/20190928093608/http://anisonsinger.blogspot.com/search/label/%E3%83%AC%E3%83%BC%E3%83%99%E3%83%AB%20-%20avex
+665	アニソンCD売り上げデータ保管庫: レーベル - キングレコード	http://web.archive.org/web/20190928093642/http://anisonsinger.blogspot.com/search/label/%E3%83%AC%E3%83%BC%E3%83%99%E3%83%AB%20-%20%E3%82%AD%E3%83%B3%E3%82%B0%E3%83%AC%E3%82%B3%E3%83%BC%E3%83%89
+666	アニソンCD売り上げデータ保管庫: レーベル - ソニー系	http://web.archive.org/web/20190928093610/http://anisonsinger.blogspot.com/search/label/%E3%83%AC%E3%83%BC%E3%83%99%E3%83%AB%20-%20%E3%82%BD%E3%83%8B%E3%83%BC%E7%B3%BB
+667	アニソンCD売り上げデータ保管庫: レーベル - ポニーキャニオン	http://web.archive.org/web/20201104020019/http://anisonsinger.blogspot.com/search/label/%E3%83%AC%E3%83%BC%E3%83%99%E3%83%AB%20-%20%E3%83%9D%E3%83%8B%E3%83%BC%E3%82%AD%E3%83%A3%E3%83%8B%E3%82%AA%E3%83%B3
+669	アニソンCD売り上げデータ保管庫: レーベル - ランティス系	http://web.archive.org/web/20190928093602/http://anisonsinger.blogspot.com/search/label/%E3%83%AC%E3%83%BC%E3%83%99%E3%83%AB%20-%20%E3%83%A9%E3%83%B3%E3%83%86%E3%82%A3%E3%82%B9%E7%B3%BB
+670	アニソンCD売り上げデータ保管庫: レーベル - ワーナー ブラザース	http://web.archive.org/web/20190928093612/http://anisonsinger.blogspot.com/search/label/%E3%83%AC%E3%83%BC%E3%83%99%E3%83%AB%20-%20%E3%83%AF%E3%83%BC%E3%83%8A%E3%83%BC%20%E3%83%96%E3%83%A9%E3%82%B6%E3%83%BC%E3%82%B9
+671	アニソンCD売り上げデータ保管庫: レーベル - 日本コロンビア	http://web.archive.org/web/20190928093609/http://anisonsinger.blogspot.com/search/label/%E3%83%AC%E3%83%BC%E3%83%99%E3%83%AB%20-%20%E6%97%A5%E6%9C%AC%E3%82%B3%E3%83%AD%E3%83%B3%E3%83%93%E3%82%A2
+672	アニソンCD売り上げデータ保管庫: レーベル - FlyingDog	http://web.archive.org/web/20190928093613/http://anisonsinger.blogspot.com/search/label/%E3%83%AC%E3%83%BC%E3%83%99%E3%83%AB%20-%20FlyingDog
+673	アニソンCD売り上げデータ保管庫: レーベル - KADOKAWA	http://web.archive.org/web/20190928093601/http://anisonsinger.blogspot.com/search/label/%E3%83%AC%E3%83%BC%E3%83%99%E3%83%AB%20-%20KADOKAWA
+674	アニソンCD売り上げデータ保管庫: レーベル - MAGES.系	http://web.archive.org/web/20190928093603/http://anisonsinger.blogspot.com/search/label/%E3%83%AC%E3%83%BC%E3%83%99%E3%83%AB%20-%20MAGES.%E7%B3%BB
+675	アニソンCD売り上げデータ保管庫: レーベル - NBCユニバーサル	http://web.archive.org/web/20190928093612/http://anisonsinger.blogspot.com/search/label/%E3%83%AC%E3%83%BC%E3%83%99%E3%83%AB%20-%20NBC%E3%83%A6%E3%83%8B%E3%83%90%E3%83%BC%E3%82%B5%E3%83%AB
+676	アニソンCD売り上げデータ保管庫: レーベル - NBCユニバーサル	http://web.archive.org/web/20190928093609/http://anisonsinger.blogspot.com/search/label/%E3%83%AC%E3%83%BC%E3%83%99%E3%83%AB%20-%20NBC%E3%83%A6%E3%83%8B%E3%83%90%E3%83%BC%E3%82%B5%E3%83%AB?max-results=1000
+677	アニソンCD売り上げデータ保管庫: レーベル - TOHO	http://web.archive.org/web/20201107020150/http://anisonsinger.blogspot.com/search/label/%E3%83%AC%E3%83%BC%E3%83%99%E3%83%AB%20-%20TOHO
+678	アニソンCD売り上げデータ保管庫: 一般アーティスト	http://web.archive.org/web/20190928093625/http://anisonsinger.blogspot.com/search/label/%E4%B8%80%E8%88%AC%E3%82%A2%E3%83%BC%E3%83%86%E3%82%A3%E3%82%B9%E3%83%88?max-results=1000
+679	アニソンCD売り上げデータ保管庫: 事務所 - ホリプロ	http://web.archive.org/web/20190928093603/http://anisonsinger.blogspot.com/search/label/%E4%BA%8B%E5%8B%99%E6%89%80%20-%20%E3%83%9B%E3%83%AA%E3%83%97%E3%83%AD
+680	アニソンCD売り上げデータ保管庫: 事務所 - ミュージックレイン	http://web.archive.org/web/20190928093601/http://anisonsinger.blogspot.com/search/label/%E4%BA%8B%E5%8B%99%E6%89%80%20-%20%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%B8%E3%83%83%E3%82%AF%E3%83%AC%E3%82%A4%E3%83%B3
+681	アニソンCD売り上げデータ保管庫: 京アニ作品	http://web.archive.org/web/20190928093628/http://anisonsinger.blogspot.com/search/label/%E4%BA%AC%E3%82%A2%E3%83%8B%E4%BD%9C%E5%93%81?max-results=1000
+682	アニソンCD売り上げデータ保管庫: 作品 - スポ根・競技	http://web.archive.org/web/20190928093632/http://anisonsinger.blogspot.com/search/label/%E4%BD%9C%E5%93%81%20-%20%E3%82%B9%E3%83%9D%E6%A0%B9%E3%83%BB%E7%AB%B6%E6%8A%80?max-results=1000
+683	アニソンCD売り上げデータ保管庫: 作品 - バトル・異能系	http://web.archive.org/web/20190928093650/http://anisonsinger.blogspot.com/search/label/%E4%BD%9C%E5%93%81%20-%20%E3%83%90%E3%83%88%E3%83%AB%E3%83%BB%E7%95%B0%E8%83%BD%E7%B3%BB?max-results=1000
+684	アニソンCD売り上げデータ保管庫: 作品 - ラブコメ・恋愛	http://web.archive.org/web/20190928093618/http://anisonsinger.blogspot.com/search/label/%E4%BD%9C%E5%93%81%20-%20%E3%83%A9%E3%83%96%E3%82%B3%E3%83%A1%E3%83%BB%E6%81%8B%E6%84%9B?max-results=1000
+685	アニソンCD売り上げデータ保管庫: 作品 - ロボット・SF	http://web.archive.org/web/20190928093607/http://anisonsinger.blogspot.com/search/label/%E4%BD%9C%E5%93%81%20-%20%E3%83%AD%E3%83%9C%E3%83%83%E3%83%88%E3%83%BBSF?max-results=1000
+686	アニソンCD売り上げデータ保管庫: 作品 - 女性向け	http://web.archive.org/web/20190928093607/http://anisonsinger.blogspot.com/search/label/%E4%BD%9C%E5%93%81%20-%20%E5%A5%B3%E6%80%A7%E5%90%91%E3%81%91?max-results=1000
+687	アニソンCD売り上げデータ保管庫: 作品 - 日常・癒し・ギャグ	http://web.archive.org/web/20190928093633/http://anisonsinger.blogspot.com/search/label/%E4%BD%9C%E5%93%81%20-%20%E6%97%A5%E5%B8%B8%E3%83%BB%E7%99%92%E3%81%97%E3%83%BB%E3%82%AE%E3%83%A3%E3%82%B0?max-results=1000
+688	アニソンCD売り上げデータ保管庫: 作品 - 音楽・歌	http://web.archive.org/web/20190928093605/http://anisonsinger.blogspot.com/search/label/%E4%BD%9C%E5%93%81%20-%20%E9%9F%B3%E6%A5%BD%E3%83%BB%E6%AD%8C?max-results=1000
+689	アニソンCD売り上げデータ保管庫: 声優が参加したユニット	http://web.archive.org/web/20190928093611/http://anisonsinger.blogspot.com/search/label/%E5%A3%B0%E5%84%AA%E3%81%8C%E5%8F%82%E5%8A%A0%E3%81%97%E3%81%9F%E3%83%A6%E3%83%8B%E3%83%83%E3%83%88?max-results=1000
+690	アニソンCD売り上げデータ保管庫: 声優と組むユニット	http://web.archive.org/web/20190928093615/http://anisonsinger.blogspot.com/search/label/%E5%A3%B0%E5%84%AA%E3%81%A8%E7%B5%84%E3%82%80%E3%83%A6%E3%83%8B%E3%83%83%E3%83%88?max-results=1000
+691	アニソンCD売り上げデータ保管庫: 女性声優 (ソロ)	http://web.archive.org/web/20210107073235/http://anisonsinger.blogspot.com/search/label/%E5%A5%B3%E6%80%A7%E5%A3%B0%E5%84%AA%20%28%E3%82%BD%E3%83%AD%29?max-results=1000
+692	アニソンCD売り上げデータ保管庫: 女性声優 (ユニット)	http://web.archive.org/web/20190928093602/http://anisonsinger.blogspot.com/search/label/%E5%A5%B3%E6%80%A7%E5%A3%B0%E5%84%AA%20%28%E3%83%A6%E3%83%8B%E3%83%83%E3%83%88%29?max-results=1000
+693	アニソンCD売り上げデータ保管庫: 女性声優 (ソロ)	http://web.archive.org/web/20201224235603/http://anisonsinger.blogspot.com/search/label/%E5%A5%B3%E6%80%A7%E5%A3%B0%E5%84%AA%20(%E3%82%BD%E3%83%AD)
+694	アニソンCD売り上げデータ保管庫: 女性声優 (ソロ)	http://web.archive.org/web/20201224235517/http://anisonsinger.blogspot.com/search/label/%E5%A5%B3%E6%80%A7%E5%A3%B0%E5%84%AA%20(%E3%82%BD%E3%83%AD)?max-results=1000&m=1
+695	アニソンCD売り上げデータ保管庫: 歌手 (ソロ)	http://web.archive.org/web/20190928093614/http://anisonsinger.blogspot.com/search/label/%E6%AD%8C%E6%89%8B%20%28%E3%82%BD%E3%83%AD%29?max-results=1000
+696	アニソンCD売り上げデータ保管庫: 歌手 (ユニット)	http://web.archive.org/web/20190928093605/http://anisonsinger.blogspot.com/search/label/%E6%AD%8C%E6%89%8B%20%28%E3%83%A6%E3%83%8B%E3%83%83%E3%83%88%29?max-results=1000
+697	アニソンCD売り上げデータ保管庫: 特集/水樹奈々関連	http://web.archive.org/web/20190928093616/http://anisonsinger.blogspot.com/search/label/%E7%89%B9%E9%9B%86%2F%E6%B0%B4%E6%A8%B9%E5%A5%88%E3%80%85%E9%96%A2%E9%80%A3?max-results=1000
+698	アニソンCD売り上げデータ保管庫: 男性声優 (ソロ)	http://web.archive.org/web/20190928093610/http://anisonsinger.blogspot.com/search/label/%E7%94%B7%E6%80%A7%E5%A3%B0%E5%84%AA%20%28%E3%82%BD%E3%83%AD%29?max-results=1000
+699	アニソンCD売り上げデータ保管庫: 男性声優 (ユニット)	http://web.archive.org/web/20190928093613/http://anisonsinger.blogspot.com/search/label/%E7%94%B7%E6%80%A7%E5%A3%B0%E5%84%AA%20%28%E3%83%A6%E3%83%8B%E3%83%83%E3%83%88%29?max-results=1000
+700	アニソンCD売り上げデータ保管庫: VOCALOID	http://web.archive.org/web/20190928093629/http://anisonsinger.blogspot.com/search/label/VOCALOID?max-results=1000
+707		http://web.archive.org/web/20230326030222/https://anisonsinger.blogspot.com/2016/03/bang-
+708		http://web.archive.org/web/20240808081108/https://anisonsinger.blogspot.com/2016/03/bang-5
+710		http://web.archive.org/web/20210425235050/https://anisonsinger.blogspot.com/2018/04/run-girls-run.html
+717		http://web.archive.org/web/20230326022543/https://anisonsinger.blogspot.com/search
+718		http://web.archive.org/web/20251023000352/https://anisonsinger.blogspot.com/search/label/%E3%82%A2%E3%83%8B%E3%83%A1%E4%B8%BB%E9%A1%8C%E6%AD%8C%E5%A3%B2%E4%B8%8A?max-results=1000
+719	アニソンCD売り上げデータ保管庫: レーベル - ランティス系	http://web.archive.org/web/20201107074204/https://anisonsinger.blogspot.com/search/label/%E3%83%AC%E3%83%BC%E3%83%99%E3%83%AB%20-%20%E3%83%A9%E3%83%B3%E3%83%86%E3%82%A3%E3%82%B9%E7%B3%BB?max-results=1000
+720	アニソンCD売り上げデータ保管庫: レーベル - 日本コロムビア	http://web.archive.org/web/20201107030019/https://anisonsinger.blogspot.com/search/label/%E3%83%AC%E3%83%BC%E3%83%99%E3%83%AB%20-%20%E6%97%A5%E6%9C%AC%E3%82%B3%E3%83%AD%E3%83%A0%E3%83%93%E3%82%A2

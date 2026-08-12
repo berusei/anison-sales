@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="940" viewBox="0 0 1400 940" role="img" aria-labelledby="title desc">
+  <title id="title">アニソン売上保管庫 データベースE-R図</title>
+  <desc id="desc">出典、マスター、観測、取り込み管理の主要テーブルと関係を示す図</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#64748b"/>
+    </marker>
+    <style>
+      .bg { fill:#f8fafc; }
+      .group { fill:none; stroke:#cbd5e1; stroke-width:2; rx:14; }
+      .source { fill:#eff6ff; stroke:#3b82f6; }
+      .master { fill:#f0fdf4; stroke:#22c55e; }
+      .observe { fill:#fff7ed; stroke:#f97316; }
+      .control { fill:#faf5ff; stroke:#a855f7; }
+      .box { stroke-width:2; rx:8; }
+      .edge { fill:none; stroke:#64748b; stroke-width:2; marker-end:url(#arrow); }
+      .edge-dash { fill:none; stroke:#64748b; stroke-width:2; stroke-dasharray:7 5; marker-end:url(#arrow); }
+      .heading { font:700 22px "DejaVu Sans", sans-serif; fill:#0f172a; }
+      .label { font:600 16px "DejaVu Sans Mono", monospace; fill:#0f172a; text-anchor:middle; dominant-baseline:middle; }
+      .small { font:14px "DejaVu Sans", sans-serif; fill:#475569; text-anchor:middle; }
+      .card { font:700 13px "DejaVu Sans", sans-serif; fill:#334155; }
+      .legend { font:15px "DejaVu Sans", sans-serif; fill:#334155; }
+    </style>
+  </defs>
+  <rect class="bg" width="1400" height="940"/>
+
+  <text class="heading" x="40" y="42">アニソン売上保管庫 — 主要E-R図</text>
+
+  <rect class="group" x="30" y="70" width="300" height="575"/>
+  <text class="heading" x="50" y="105">出典層</text>
+  <rect class="box source" x="70" y="135" width="220" height="58"/>
+  <text class="label" x="180" y="164">source_documents</text>
+  <rect class="box source" x="70" y="245" width="220" height="58"/>
+  <text class="label" x="180" y="274">source_sheets</text>
+  <rect class="box source" x="70" y="355" width="220" height="58"/>
+  <text class="label" x="180" y="384">source_rows</text>
+  <rect class="box source" x="70" y="485" width="220" height="58"/>
+  <text class="label" x="180" y="514">record_lineage</text>
+
+  <path class="edge" d="M180 193 L180 245"/><text class="card" x="190" y="224">1 : N</text>
+  <path class="edge" d="M180 303 L180 355"/><text class="card" x="190" y="334">1 : N</text>
+  <path class="edge" d="M180 413 L180 485"/><text class="card" x="190" y="452">1 : N</text>
+
+  <rect class="group" x="360" y="70" width="500" height="790"/>
+  <text class="heading" x="380" y="105">マスター層</text>
+  <rect class="box master" x="400" y="135" width="180" height="58"/>
+  <text class="label" x="490" y="164">artists</text>
+  <rect class="box master" x="640" y="135" width="180" height="58"/>
+  <text class="label" x="730" y="164">artist_members</text>
+  <rect class="box master" x="400" y="265" width="180" height="58"/>
+  <text class="label" x="490" y="294">releases</text>
+  <rect class="box master" x="640" y="265" width="180" height="58"/>
+  <text class="label" x="730" y="294">release_artists</text>
+  <rect class="box master" x="400" y="395" width="180" height="58"/>
+  <text class="label" x="490" y="424">tracks</text>
+  <rect class="box master" x="640" y="395" width="180" height="58"/>
+  <text class="label" x="730" y="424">release_tracks</text>
+  <rect class="box master" x="400" y="525" width="180" height="58"/>
+  <text class="label" x="490" y="554">works</text>
+  <rect class="box master" x="640" y="525" width="180" height="58"/>
+  <text class="label" x="730" y="554">tie_ins</text>
+  <rect class="box master" x="400" y="655" width="180" height="58"/>
+  <text class="label" x="490" y="684">release_groups</text>
+  <rect class="box master" x="640" y="655" width="180" height="58"/>
+  <text class="label" x="730" y="684">group_members</text>
+
+  <path class="edge" d="M580 164 L640 164"/><text class="card" x="600" y="153">1:N</text>
+  <path class="edge" d="M490 193 L490 265"/><text class="card" x="500" y="234">N:M</text>
+  <path class="edge" d="M580 294 L640 294"/><text class="card" x="600" y="283">1:N</text>
+  <path class="edge" d="M490 323 L490 395"/><text class="card" x="500" y="364">N:M</text>
+  <path class="edge" d="M580 424 L640 424"/><text class="card" x="600" y="413">1:N</text>
+  <path class="edge" d="M580 554 L640 554"/><text class="card" x="600" y="543">1:N</text>
+  <path class="edge" d="M490 713 L490 742 L730 742 L730 713"/><text class="card" x="600" y="762">1:N</text>
+  <path class="edge-dash" d="M730 525 L730 453"/>
+
+  <rect class="group" x="890" y="70" width="480" height="575"/>
+  <text class="heading" x="910" y="105">観測層</text>
+  <rect class="box observe" x="930" y="135" width="190" height="58"/>
+  <text class="label" x="1025" y="164">chart_sources</text>
+  <rect class="box observe" x="1150" y="135" width="180" height="58"/>
+  <text class="label" x="1240" y="164">charts</text>
+  <rect class="box observe" x="930" y="265" width="190" height="58"/>
+  <text class="label" x="1025" y="294">chart_periods</text>
+  <rect class="box observe" x="1150" y="265" width="180" height="58"/>
+  <text class="label" x="1240" y="294">observations</text>
+  <rect class="box observe" x="930" y="395" width="190" height="58"/>
+  <text class="label" x="1025" y="424">cert_levels</text>
+  <rect class="box observe" x="1150" y="395" width="180" height="58"/>
+  <text class="label" x="1240" y="424">certifications</text>
+  <rect class="box observe" x="930" y="525" width="190" height="58"/>
+  <text class="label" x="1025" y="554">ranking_sets</text>
+  <rect class="box observe" x="1150" y="525" width="180" height="58"/>
+  <text class="label" x="1240" y="554">ranking_entries</text>
+
+  <path class="edge" d="M1120 164 L1150 164"/><text class="card" x="1124" y="151">1:N</text>
+  <path class="edge" d="M1240 193 L1240 265"/><text class="card" x="1250" y="234">1:N</text>
+  <path class="edge" d="M1120 294 L1150 294"/><text class="card" x="1124" y="281">1:N</text>
+  <path class="edge" d="M1120 424 L1150 424"/><text class="card" x="1124" y="411">1:N</text>
+  <path class="edge" d="M1120 554 L1150 554"/><text class="card" x="1124" y="541">1:N</text>
+
+  <path class="edge-dash" d="M580 294 L865 294 L865 345 L1150 345 L1150 314"/>
+  <path class="edge-dash" d="M580 424 L875 424 L875 365 L1175 365 L1175 323"/>
+  <path class="edge-dash" d="M580 424 L855 424 L855 475 L1240 475 L1240 453"/>
+  <path class="edge-dash" d="M290 514 L350 514 L350 820 L1130 820 L1130 583"/>
+
+  <rect class="group" x="890" y="675" width="480" height="185"/>
+  <text class="heading" x="910" y="710">取り込み管理</text>
+  <rect class="box control" x="930" y="745" width="190" height="58"/>
+  <text class="label" x="1025" y="774">import_runs</text>
+  <rect class="box control" x="1150" y="745" width="180" height="58"/>
+  <text class="label" x="1240" y="774">import_issues</text>
+  <path class="edge" d="M1120 774 L1150 774"/><text class="card" x="1124" y="760">1:N</text>
+  <path class="edge-dash" d="M930 774 L260 774 L260 413"/>
+
+  <line x1="45" y1="900" x2="95" y2="900" class="edge"/>
+  <text class="legend" x="110" y="905">所有・包含関係（原則1:N）</text>
+  <line x1="390" y1="900" x2="440" y2="900" class="edge-dash"/>
+  <text class="legend" x="455" y="905">参照・来歴関係</text>
+  <text class="small" x="1140" y="905">詳細なカラムと制約は SITE_PLAN.md §5 を参照</text>
+</svg>

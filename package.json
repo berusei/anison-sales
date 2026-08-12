@@ -1,0 +1,11 @@
+{
+  "name": "anison-sales-archive",
+  "private": true,
+  "workspaces": ["apps/*"],
+  "scripts": {
+    "dev": "npm run dev --workspace=apps/web",
+    "build": "npm run build --workspace=apps/web",
+    "typecheck": "npm run typecheck --workspace=apps/web",
+    "import:sample": "python3 scripts/import/import_sample.py"
+  }
+}
