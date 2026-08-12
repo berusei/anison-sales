@@ -11,8 +11,8 @@ export async function generateMetadata({ params }: { params: Promise<{ category:
   const { category, slug } = await params;
   const subject = getSubject(slug);
   if (!subject || subject.category !== category) return { title: "資料が見つかりません" };
-  const title = subject.name;
-  const description = `${title}の復元済み売上資料・スプレッドシート`;
+  const title = `${subject.name} | ${SITE_NAME}`;
+  const description = `${title}の各種音楽媒体における売上資料（※2019～2020年時点）`;
   const url = `/${category}/${slug}/`;
   return {
     title,
